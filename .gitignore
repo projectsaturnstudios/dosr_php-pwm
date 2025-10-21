@@ -1,0 +1,38 @@
+# Zephir compiled files
+ext/
+.temp/
+.zephir/
+*.o
+*.lo
+*.la
+.libs/
+.deps/
+
+# Build artifacts
+*.c
+*.h
+config.*
+compile
+compile*.log
+install-sh
+libtool
+ltmain.sh
+missing
+mkinstalldirs
+
+# PHP extension
+*.so
+modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+

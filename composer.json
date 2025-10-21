@@ -1,0 +1,28 @@
+{
+    "name": "dept-of-scrapyard-robotics/php-pwm",
+    "description": "PHP PWM Hardware Control Extension",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Angel Gonzalez",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "phalcon/zephir": "^0.17"
+    },
+    "keywords": [
+        "pwm",
+        "hardware",
+        "jetson",
+        "gpio",
+        "fan-control",
+        "embedded"
+    ]
+}
+
+
